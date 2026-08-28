@@ -1,0 +1,13 @@
+{
+  "tailwindCSS.tailwindConfig": "client/myapp/tailwind.config.cjs",
+  "tailwindCSS.includeLanguages": {
+    "javascript": "javascript",
+    "javascriptreact": "javascript",
+    "typescriptreact": "typescript"
+  },
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  }
+}
