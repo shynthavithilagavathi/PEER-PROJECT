@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: peer-project-hub-api
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: CLIENT_URL
+        value: https://peer-project-hub-seven.vercel.app
+      - key: MONGODB_URI
+        sync: false
+      - key: FIREBASE_ADMIN_PROJECT_ID
+        sync: false
+      - key: FIREBASE_ADMIN_CLIENT_EMAIL
+        sync: false
+      - key: FIREBASE_ADMIN_PRIVATE_KEY
+        sync: false
